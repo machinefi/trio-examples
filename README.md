@@ -68,6 +68,7 @@ print(f"Job started: {job['job_id']}")
 | [quickstart/live_digest.py](quickstart/live_digest.py) | Stream summarization |
 | [webhook-server/](webhook-server/) | FastAPI webhook receiver |
 | [mcp/](mcp/) | AI agent integration (Claude, GPT) |
+| [openclaw/](openclaw/) | OpenClaw skill — smart camera alerts via chat |
 
 ## Installation
 
